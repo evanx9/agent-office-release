@@ -161,6 +161,30 @@ bars for Opus, a white middle bar for Sonnet and a dot for Haiku.
 Helpers wear a mini copy of their lead's hat, and the badge of the model they
 run on, which can differ from their lead's.
 
+## New in 1.9.3
+
+- **The approval prompt names the right command.** When a command had failed
+  earlier in the turn, the prompt could show that one instead of the command
+  waiting for you.
+- **Windows: an old toast can't answer a new prompt.** Approve and Deny on a
+  notification only answer the prompt they were shown for. A click on an older
+  one just opens the session.
+- **A laptop that slept no longer marks a session stuck.** Time spent asleep
+  doesn't count.
+- **Agent Office no longer types `/model` into your sessions**, so it can't
+  undo a model switch you made yourself.
+- **One-time Claude Code notices are left for you to answer.** The first prompt
+  you give a new session waits until the session is ready.
+- **See which sessions run an older Claude Code.** After `claude update`,
+  sessions that are still on the old version say so.
+
+## New in 1.9.2
+
+- **A session stays yours after `/clear`.** It keeps its terminal, name and
+  done-criteria. Before, the app lost its connection to the session and you
+  could not reply to it, rename it or kill it.
+- **Links in the terminal pane open in your browser.**
+
 ## New in 1.9.1
 
 - **Mac users: update now.** In 1.9.0 installed from npm, starting a session
